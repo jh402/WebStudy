@@ -11,3 +11,8 @@ HyperText Markup Language의 약자
 ```html
 <h1 class="title">Hello HTML</h1>
 ```
+
+## 주석
+```html
+<!-- 주석 사용 -->
+```
