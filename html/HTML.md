@@ -17,7 +17,7 @@ HyperText Markup Language의 약자
 <!-- 주석 사용 -->
 ```
 
-# HTML5 페이지 구조
+## HTML5 페이지 구조
 ```html
 <!DOCTYPE html>
 <html>
@@ -53,14 +53,14 @@ HyperText Markup Language의 약자
 |style|스타일시트 추가|
 |base|기본 경로 지정|
 
-# 오류와 검증
+## 오류와 검증
 웹 브라우저의 검사 기능을 이용하여 디버그 가능
 
-## 방법
+### 방법
 - 마우스 우클릭 - 검사
 - 키보드 F12 버튼 누르기
 - 키보드 Ctrl+Shift+I 버튼 누르기
 
-## 검사 탭
+### 검사 탭
 - Elements 탭에서 HTML 페이지의 계층 구조와 각 태그에 적용된 스타일 확인 가능
 - Consol 탭에서 오류를 확인하거나 자바스크립트 코드를 추가로 입려할 때 사용
